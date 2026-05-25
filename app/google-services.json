@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "557524477711",
+    "firebase_url": "https://potd-56b2d-default-rtdb.firebaseio.com",
+    "project_id": "potd-56b2d",
+    "storage_bucket": "potd-56b2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557524477711:android:f0420947339bc10d91007a",
+        "android_client_info": {
+          "package_name": "com.example.potd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCN0kr9UJGeGjPpwkNuMexbcGj6Ks1a3P8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
