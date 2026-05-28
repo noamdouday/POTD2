@@ -42,7 +42,7 @@ import okhttp3.Response;
 public abstract class AIHELPER {
 
     static OkHttpClient client = new OkHttpClient();
-    public static final String OPENAI_API_KEY = "NA UH";
+    public static final String OPENAI_API_KEY = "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";
 
     public static void runAIModel(Activity a, String prompt, Listener listener) {
 
